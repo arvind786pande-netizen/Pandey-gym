@@ -1,0 +1,6 @@
+{
+  "name": "Pandey Gym",
+  "description": "Official fitness and wellness companion for Pandey Gym in Lakhimpur Kheri. Browse the 7-day workout split, use the live rest timer and BMI calculator, explore membership plans, and connect with coach Arvind Pandey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Pandey Gym</string>
+    <string name="brand_tagline">Fitness &amp; Wellness • Lakhimpur Kheri</string>
+    <string name="hero_headline">FORGE YOUR\nSTRONGEST SELF</string>
+    <string name="hero_subtitle">Structured 7-day training led by Arvind Pandey. Open 7 days a week on Nighasan Road.</string>
+    <string name="status_open_now">OPEN NOW</string>
+    <string name="status_closed_now">CLOSED NOW</string>
+    <string name="hours_morning_label">Morning Slot</string>
+    <string name="hours_morning_time">5:00 AM – 10:00 AM</string>
+    <string name="hours_evening_label">Evening Slot</string>
+    <string name="hours_evening_time">4:00 PM – 10:00 PM</string>
+    <string name="hours_days">Monday – Sunday • Open All Week</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_schedule">Workouts</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_plans">Plans</string>
+
+    <string name="trainer_name">Arvind Pandey</string>
+    <string name="trainer_role">Founder &amp; Head Coach</string>
+    <string name="trainer_bio">Dedicated to total body transformation through progressive overload, proper form, recovery discipline, and balanced Indian nutrition.</string>
+    <string name="gym_address">Nighasan Road, Gausala Market, Balu Deeh, Lakhimpur Kheri, UP 262701</string>
+    <string name="gym_phone">+91 7007734812</string>
+    <string name="gym_phone_raw">+917007734812</string>
+    <string name="gym_email">pandeya0760@gmail.com</string>
+    <string name="gym_website">https://gym-pandey.vercel.app/</string>
+
+    <string name="section_todays_split">TODAY\'S SPLIT</string>
+    <string name="section_transformation">8–12 WEEK CHALLENGE</string>
+    <string name="section_pro_tips">PRO TIPS FOR RESULTS</string>
+    <string name="section_weekly_split">7-DAY WORKOUT SPLIT</string>
+    <string name="section_bmi_calculator">BMI &amp; MACRO CALCULATOR</string>
+    <string name="section_membership">MEMBERSHIP PLANS</string>
+    <string name="section_visit_us">VISIT &amp; CONNECT</string>
+
+    <string name="action_start_workout">View Today\'s Routine</string>
+    <string name="action_call">Call</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_directions">Directions</string>
+    <string name="action_email">Email</string>
+    <string name="action_website">Visit Website</string>
+    <string name="action_join_plan">Enquire Now</string>
+    <string name="action_reset_session">Reset Session</string>
+    <string name="action_start_timer">Start Rest</string>
+    <string name="action_pause_timer">Pause</string>
+    <string name="action_reset_timer">Reset</string>
+    <string name="action_calculate_bmi">Save Profile</string>
+
+    <string name="cd_hero_banner">Modern dark strength training floor at Pandey Gym</string>
+    <string name="cd_trainer_photo">Coach Arvind Pandey portrait</string>
+    <string name="cd_strength_banner">Heavy matte black barbell weight plates</string>
+    <string name="cd_cardio_banner">Commercial treadmill cardio zone</string>
+    <string name="cd_brand_logo">Pandey Gym crest logo</string>
+</resources>
